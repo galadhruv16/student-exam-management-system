@@ -1,0 +1,5 @@
+{
+  "name": "Student Exam Management System",
+  "description": "An application for administrators to create and manage quizzes, and for students to take exams and view their results. It features separate access portals for admins and students with a secure login system.",
+  "requestFramePermissions": []
+}
